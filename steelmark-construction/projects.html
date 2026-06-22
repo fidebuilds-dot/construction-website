@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View Steelmark Construction's portfolio of completed commercial, residential, industrial, and renovation projects. See our quality craftsmanship.">
+  <title>Our Portfolio | Steelmark Construction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo" id="logo-link">
+        <div class="logo-icon" aria-hidden="true"></div>
+        <span class="logo-text">STEEL<span>MARK</span></span>
+      </a>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu" id="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" id="nav-home">Home</a></li>
+        <li><a href="services.html" id="nav-services">Services</a></li>
+        <li><a href="projects.html" class="active" id="nav-projects">Projects</a></li>
+        <li><a href="contact.html" id="nav-contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header" id="projects-header">
+    <div class="container">
+      <h1>Our Work</h1>
+      <p>A track record built in concrete and steel.</p>
+    </div>
+  </header>
+
+  <!-- Filter & Portfolio Grid Section -->
+  <section class="section" id="portfolio-wrap">
+    <div class="container">
+      
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" role="tablist" aria-label="Project Categories">
+        <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-tab" data-filter="residential" role="tab" aria-selected="false">Residential</button>
+        <button class="filter-tab" data-filter="commercial" role="tab" aria-selected="false">Commercial</button>
+        <button class="filter-tab" data-filter="industrial" role="tab" aria-selected="false">Industrial</button>
+        <button class="filter-tab" data-filter="renovation" role="tab" aria-selected="false">Renovation</button>
+      </div>
+
+      <!-- Project Grid -->
+      <div class="project-grid featured-grid">
+        
+        <!-- Project 1: Sunrise Residency Complex -->
+        <article class="project-card" data-category="residential">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Residential</span>
+            <img class="project-img" src="images/project2.jpg" alt="Sunrise Residency Custom Home Frame">
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Austin, TX</span>
+              <span>Completed 2023</span>
+            </div>
+            <h3>Sunrise Residency Complex</h3>
+            <p>Premium multi-family housing development showcasing concrete-steel composites and custom luxury spacing.</p>
+          </div>
+        </article>
+
+        <!-- Project 2: Harborview Office Tower -->
+        <article class="project-card" data-category="commercial">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Commercial</span>
+            <img class="project-img" src="images/project1.jpg" alt="Harborview Tower Steel Framing Skyscraper">
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Houston, TX</span>
+              <span>Completed 2024</span>
+            </div>
+            <h3>Harborview Office Tower</h3>
+            <p>A structural marvel featuring 24 floors of custom reinforced steel framework and energy-efficient architecture.</p>
+          </div>
+        </article>
+
+        <!-- Project 3: Elmwood Industrial Unit -->
+        <article class="project-card" data-category="industrial">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Industrial</span>
+            <img class="project-img" src="images/project3.jpg" alt="Elmwood Factory Warehouse Construction">
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Dallas, TX</span>
+              <span>Completed 2024</span>
+            </div>
+            <h3>Elmwood Industrial Unit</h3>
+            <p>A heavy-duty factory storage and distribution hub designed with reinforced columns for high capacity loads.</p>
+          </div>
+        </article>
+
+        <!-- Project 4: Metropolitan Retail Center -->
+        <article class="project-card" data-category="commercial">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Commercial</span>
+            <img class="project-img" src="images/project4.jpg" alt="Metropolitan Commercial Center Steel Trusses">
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>San Antonio, TX</span>
+              <span>Completed 2022</span>
+            </div>
+            <h3>Metropolitan Retail Center</h3>
+            <p>Multi-tenant mixed retail center combining modern steel architectures with broad parking facilities.</p>
+          </div>
+        </article>
+
+        <!-- Project 5: Hillside Villa Estates -->
+        <article class="project-card" data-category="residential">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Residential</span>
+            <img class="project-img" src="images/project5.jpg" alt="Hillside Villa Luxury Home Framework">
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>El Paso, TX</span>
+              <span>Completed 2023</span>
+            </div>
+            <h3>Hillside Villa Estates</h3>
+            <p>An elite gated neighborhood consisting of 12 custom luxury homes built into complex hillside terrains.</p>
+          </div>
+        </article>
+
+        <!-- Project 6: Bayview Depot Remodeling -->
+        <article class="project-card" data-category="renovation">
+          <div class="project-img-wrapper">
+            <span class="project-tag">Renovation</span>
+            <img class="project-img" src="images/project6.jpg" alt="Historic Coastal Depot Renovation Structural Frame">
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Galveston, TX</span>
+              <span>Completed 2025</span>
+            </div>
+            <h3>Bayview Depot Remodeling</h3>
+            <p>Structural retrofit and spatial repurposing of a historic coastal depot into modern offices.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- By the Numbers Stats Bar -->
+  <section class="stats-bar" id="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>500+</h3>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat-item">
+          <h3>12</h3>
+          <p>States Served</p>
+        </div>
+        <div class="stat-item">
+          <h3>$2B+</h3>
+          <p>Construction Value</p>
+        </div>
+        <div class="stat-item">
+          <h3>98%</h3>
+          <p>Client Satisfaction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client/Partner Logos Bar -->
+  <section class="partners-section" id="partner-logos">
+    <div class="container">
+      <h3>TRUSTED BY LEADING DEVELOPERS AND ENTERPRISES</h3>
+      <div class="partners-strip">
+        <div class="partner-logo"><span>APEX DEV</span></div>
+        <div class="partner-logo"><span>VORTEX INC</span></div>
+        <div class="partner-logo"><span>TITAN BLDG</span></div>
+        <div class="partner-logo"><span>CREST RE</span></div>
+        <div class="partner-logo"><span>NEXUS GRP</span></div>
+        <div class="partner-logo"><span>SUMMIT CO</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Column 1 -->
+        <div class="footer-col footer-about">
+          <div class="footer-logo">
+            <div class="logo-icon" aria-hidden="true"></div>
+            <span class="logo-text">STEEL<span>MARK</span></span>
+          </div>
+          <p>Built to Last. Engineered to Impress. Steelmark Construction delivers structural strength, commercial engineering, and custom solutions across the country.</p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="projects.html">Our Projects</a></li>
+            <li><a href="contact.html">Get In Touch</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <ul class="footer-contact-info">
+            <li>
+              <span class="icon" aria-hidden="true">📍</span>
+              <span>4821 Industrial Blvd, Suite 300,<br>Houston, TX 77001</span>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">📞</span>
+              <span>+1 (832) 555-0194</span>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">📧</span>
+              <span>projects@steelmarkconstruction.com</span>
+            </li>
+          </ul>
+          <div class="social-icons">
+            <a href="#" aria-label="Steelmark Facebook">FB</a>
+            <a href="#" aria-label="Steelmark Instagram">IG</a>
+            <a href="#" aria-label="Steelmark LinkedIn">LN</a>
+            <a href="#" aria-label="Steelmark YouTube">YT</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2025 Steelmark Construction. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
